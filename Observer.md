@@ -25,6 +25,6 @@ The main entities enrolled in this patterns are:
 
 ## References
 
-Erich Gamma, Richard Helm, Ralph Johnson, and John Vlissides. 1995. Design Patterns: Elements of Reusable Object-Oriented Software. Addison-Wesley Longman Publishing Co., Inc., Boston, MA, USA.
+*Erich Gamma, Richard Helm, Ralph Johnson, and John Vlissides. 1995. Design Patterns: Elements of Reusable Object-Oriented Software. Addison-Wesley Longman Publishing Co., Inc., Boston, MA, USA.*
 
-http://sourcemaking.com/design_patterns/observer
+*http://sourcemaking.com/design_patterns/observer*
