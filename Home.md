@@ -1,1 +1,13 @@
-Welcome to the design_patterns_studies wiki!
+# Design patterns
+
+# Object oriented design patterns
+
+# Importance
+
+## Classification
+
+### Behavorial patterns
+
+### Creational patterns
+
+### Structural patterns
