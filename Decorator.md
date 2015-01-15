@@ -1,1 +1,1 @@
-Behavorial Pattern
+Structural Pattern
